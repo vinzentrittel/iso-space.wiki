@@ -1,4 +1,3 @@
-# Item System
 Find all implemented features and a link to the specific manual in the list below:
 * [The Inventory](#the-inventory)
 * [The Item Database](#the-item-database)
