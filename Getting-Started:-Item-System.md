@@ -1,10 +1,3 @@
-Find all implemented features and a link to the specific manual in the list below:
-* [Setup](#setup)
-* [Creating Items](#creating-items)
-* [Interact with The Items](#interact-with-the-items)
-* [Contain Items](#contain-items)
-* [Making Things Solid](#making-things-solid)
-
 ## Setup
 If you are not going to use the default scene (so in most cases!), add the _Inventory prefab from the Prefabs folder to the hierarchy. Then you are ready to start.
 
