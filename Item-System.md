@@ -1,13 +1,13 @@
 # Item System
 Find all implemented features and a link to the specific manual in the list below:
-* [The Inventory](##The-Inventory)
-* [The Item Database](##The-Item-Database)
-* [The Items](##The-Items)
-* [The Item Container](##The-Item-Container)
-* [The Trigger Item Script](##The-Trigger-Item-Script)
-* [The Item Feed](##The-Item-Feed)
-* [Fine Tuning The Prefabs](##Fine-### ## Tuning-The-Prefabs)
-* Changelog
+* [The Inventory](#The-Inventory)
+* [The Item Database](#The-Item-Database)
+* [The Items](#The-Items)
+* [The Item Container](#The-Item-Container)
+* [The Trigger Item Script](#The-Trigger-Item-Script)
+* [The Item Feed](#The-Item-Feed)
+* [Fine Tuning The Prefabs](#Fine-Tuning-The-Prefabs)
+* [Change Log](#Change-Log)
 
 ## The Inventory
 The inventory is quite easy to set up. Just create an empty GameObject in the scene, name it whatever you feel like. Only two more things left to do. First go to 'Add Component' in the empty's Inspector and select scripts→Item Database. You now have all the item information available, for the whole game. Great!
