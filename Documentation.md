@@ -1,5 +1,3 @@
-# Documentation
-
 An in-depth description on how to use and alter the components in this project.
 
 ## Contents
