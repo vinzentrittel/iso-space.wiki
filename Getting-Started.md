@@ -1,5 +1,3 @@
-# Getting Started
-
 A brief description on how to use the components in this project.
 
 ## Contents
