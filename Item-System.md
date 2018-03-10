@@ -1,13 +1,13 @@
 # Item System
 Find all implemented features and a link to the specific manual in the list below:
-* [The Inventory](##-The-Inventory)
-* [The Item Database](##-The-Item-Database)
-* [The Items](##-The-Items)
-* [The Item Container](##-The-Item-Container)
-* [The Trigger Item Script](##-The-Trigger-Item-Script)
-* [The Item Feed](##-The-Item-Feed)
-* [Fine Tuning The Prefabs](##-Fine-Tuning-The-Prefabs)
-* [Change Log](##-Change-Log)
+* [The Inventory](#The_Inventory)
+* [The Item Database](#The_Item_Database)
+* [The Items](#The_Items)
+* [The Item Container](#The_Item_Container)
+* [The Trigger Item Script](#The_Trigger_Item_Script)
+* [The Item Feed](#Item-Feed)
+* [Fine Tuning The Prefabs](#Fine_Tuning_The_Prefabs)
+* [Change Log](#Change_Log)
 
 ## The Inventory
 The inventory is quite easy to set up. Just create an empty GameObject in the scene, name it whatever you feel like. Only two more things left to do. First go to 'Add Component' in the empty's Inspector and select scripts→Item Database. You now have all the item information available, for the whole game. Great!
@@ -60,6 +60,8 @@ To adapt the bounding box, you may want to reset the position and size of the Em
 
 Pick up the items from a container: Great fun!
 
+# Testline
+
 
 ## The Trigger Item Script
 I liked this feature so much (see the section above), that I made it available to all physical components: StoreItem, MoveItem, ItemContainer. Create a children without a renderer attached and use it's box collider as a trigger, by checking "Is Trigger" and adding the TriggerItem script.
@@ -92,3 +94,5 @@ In my great generosity I provided the prefab to the inventory. If you are lazy, 
 
 ## Change Log
 No changes.
+
+[Item System](#Testline)
