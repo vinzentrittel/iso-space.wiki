@@ -1,4 +1,4 @@
-* Main Page
+* [Main Page](https://github.com/vinzentrittel/iso-space/wiki)
 * Getting Started
-* Documentation
+* [Documentation](https://github.com/vinzentrittel/iso-space/wiki/Documentation)
 * Contribute
