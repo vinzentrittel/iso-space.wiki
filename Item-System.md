@@ -62,9 +62,11 @@ Pick up the items from a container: Great fun!
 
 
 ## The Trigger Item Script
-I liked this feature so much (see the section above), that I made it available to all physical components: StoreItem, MoveItem, ItemContainer. Create a children without a renderer attached and use it's box collider as a trigger, by checking "Is Trigger" and adding the TriggerItem script.
+I liked this feature so much (see the section above), that I made it available to all physical components: StoreItem, MoveItem, ItemContainer. An object with this script attached will call its parents public OnTriggerStay(Collider) function. (MoveItem.OnTriggerStay, StoreItem.OnTriggerStay or ItemContainer.OnTriggerStay in that order)
 
-To not confuse the feed update too much, make sure that the very item, has it's "Is Trigger" unchecked.
+Create a children without a renderer attached and use it's box collider as a trigger, by checking "Is Trigger" and adding the TriggerItem script. 
+
+To not confuse the feed update too much, make sure that the very item, has it's "Is Trigger" unchecked. 
 
 
 ## The Quest Item Script
