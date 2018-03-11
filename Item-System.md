@@ -4,6 +4,7 @@ Find all implemented features and a link to the specific manual in the list belo
 * [The Items](#the-items)
 * [The Item Container](#the-item-container)
 * [The Trigger Item Script](#the-trigger-item-script)
+* [The Quest Item Script](#the-quest-item-script)
 * [The Item Feed](#the-item-feed)
 * [Fine Tuning The Prefabs](#fine-tuning-the-prefabs)
 * [Change Log](#change-log)
@@ -64,6 +65,18 @@ Pick up the items from a container: Great fun!
 I liked this feature so much (see the section above), that I made it available to all physical components: StoreItem, MoveItem, ItemContainer. Create a children without a renderer attached and use it's box collider as a trigger, by checking "Is Trigger" and adding the TriggerItem script.
 
 To not confuse the feed update too much, make sure that the very item, has it's "Is Trigger" unchecked.
+
+
+## The Quest Item Script
+A player might be overwhelmed with the sheer number of object in a scene. They might not be able to tell the importance of an item, or if they can even interact with it. This is the purpose of the QuestItem script. It snaps a 3D text to an object and keeps it relative to the isometric camera angle.
+
+To create your own text – other than the prefabricated ItemUtils/_HoverText – make sure a Text Mesh component is attached to your text object. Add whatever components you need. To keep things organized, make your new object a child to the target item.
+
+Now add the ItemController/QuestItem script to the target item (not the text object!) and alter the Display Text inside the Inspector view.
+
+Note that the script prompts for a Hover Text instance. This is where you pass the instance to your custom text object. Prefabs have to be an instance in the scene first.
+
+If the hovering text should be disabled from a script, call QuestItem.HideText().
 
 
 ## The Item Feed
