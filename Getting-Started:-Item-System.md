@@ -18,6 +18,14 @@ To make the inventory know about what model is related to what item, it needs a 
 The entry must be inserted before the last closing ] right at the bottom of the file. Also note the comma in front of the the {.
 
 
+## Hovering Description
+To prevent the player from being lost, you can make a descriptive text hover over any object.
+
+First add the ItemController/QuestItem script. Insert the Display Text in the Inspector. Below, the script prompts for Hover Text.
+
+See the ItemUtils prefabs and drag and drop the _HoverText prefab onto the target object. And drag and drop the fresh instance into the Hover Text slot.
+
+
 ## Interact With The Items
 To store items from the ground in your inventory, attach the StoreItem script (Assets/scripts/ItemController) onto the prefab. After, change the ID in the inspector under Store Item to the unique one from the database. Also check the Collider's (e.g. Box Collider) "Is Trigger" option.
 
