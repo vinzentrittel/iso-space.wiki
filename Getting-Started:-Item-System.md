@@ -44,3 +44,10 @@ All objects we created so far are walk-through only. To change that uncheck the 
 Now Add Component>Physics>Sphere Collider (or whatever shape fits best), adjust the Collider settings in the Inspector, and check "Is Trigger". Drop the TriggerItem script on the Empty, and you are set up.
 
 You can use this procedure for items (movable and storable) as well, as item containers.
+
+## Interact With The Environment
+There is a little bit of coding involved if you want to trigger certain behavior, but bear with me.
+
+Throw the ItemUtils/_Trigger prefab on the object, you want to interact with. Now go to the inspector and insert the Trigger Item id (see database). If the player collides with the _Trigger and they have this item currently in their inventory, the _Trigger will, … well trigger a certain behavior.
+
+To define such behavior, define it in a separate script and let the component implement the TriggerObject.Action interface. Define the to be triggered behavior by implementing the pure virtual execute() function.
