@@ -6,6 +6,7 @@ Find all implemented features and a link to the specific manual in the list belo
 * [The Trigger Item Script](#the-trigger-item-script)
 * [The Quest Item Script](#the-quest-item-script)
 * [The Item Feed](#the-item-feed)
+* [The Trigger Object Script](#the-trigger-object-script)
 * [Fine Tuning The Prefabs](#fine-tuning-the-prefabs)
 * [Change Log](#change-log)
 
@@ -99,6 +100,18 @@ Fade Away Speed sets the time it takes, for the whole feed to vanish. The animat
 Last but not least, you can control the color of this very marker via Selection Slot. But beware, the script will override the alpha channel (thus it’s opacity). If you are playing with the colors, have the alpha at 255. To match the in game color.
 
 That’s all there is to it. If you defined all prefabs’ and handles’ data to the database, you now have an inventory.
+
+
+## The Trigger Object Script
+A game would not be any fun, if there is no interaction with the environment whatsoever. The TriggerObject script is one possibility to implement an interaction.
+
+First create an Empty object, and give it a collider. The collider will later establish the area, from where it can be triggered. Once that is done, attach the ItemController/TriggerObject script. In the inspector, you can select the items id, that should be possessed by the player in order to trigger the object. A related prefab would be ItemUtils/_Trigger.
+
+Now make your custom trigger a child to the object you want to trigger. In the script of the – now – parent, you want to target, make the class implement the TriggerObject.Action interface. If you are not sure how to do that, it works like an inheritance:
+
+	public class MyScript : MonoBehaviour, TriggerObject.Action {...}
+
+Your script must now implement the pure virtual, public function execute(). This is the function that will be called by the trigger object.
 
 
 ## Fine Tuning the Prefabs
