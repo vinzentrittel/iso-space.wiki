@@ -9,9 +9,9 @@
   * [File Organization](#file-organization)
 * [How to name your files](#filename)
 
-Since we are using Unity3D 2017, the options on a programming language are limited. All scripts are written in C#. Out main reason to go with this language is, it is the only supported one, at the moment.
+Since we are using Unity3D 2017, the options on a programming language are limited. All scripts are written in C#. Our main reason to go with this language is, it is the only supported one, at the moment.
 
-We unite programmers with a varying background, hence we need to decide on a coding convention. We go with the guide, proposed by Unity themselves:
+We unite programmers with varying backgrounds, hence we need to decide on a coding convention. We go with the guide, proposed by Unity themselves:
 
 # [C# Coding Guidelines](http://wiki.unity3d.com/index.php/Csharp_Coding_Guidelines)
 
@@ -197,7 +197,7 @@ We unite programmers with a varying background, hence we need to decide on a cod
 ## Not Covered?
 For every case not covered by the above guide, consult the [C# Coding Conventions by Microsoft](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
 
-When still in doubt, consult common sense ;)
+When still in doubt, consult [common sense](https://google.com) ;)
 
 
 # Filename
