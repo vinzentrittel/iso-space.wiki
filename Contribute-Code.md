@@ -201,4 +201,4 @@ When still in doubt, consult [common sense](https://google.com) ;)
 
 
 # Filename
-Follow the UpperCaseConvention for your *.cs files
+Follow the **UpperCaseConvention** for your *.cs files
