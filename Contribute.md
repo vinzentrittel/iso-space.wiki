@@ -4,6 +4,6 @@ I imagine that right now, you're feeling a bit like Alice. Tumbling down the rab
 
 # Contribution
 Ok, ok, I want to contribute to
-* the codebase
+* [the codebase](https://github.com/vinzentrittel/iso-space/wiki/Contribute-Code)
 * the assets
 * a bug free world
