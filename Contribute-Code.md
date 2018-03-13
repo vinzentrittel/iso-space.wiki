@@ -7,7 +7,7 @@
   * [Spacing](#spacing)
   * [Naming](#naming)
   * [File Organization](#file-organization)
-  * [More Conventions](#not-covered?)
+  * [More Conventions](#more-conventions)
 * [How to name your files](#filename)
 
 Since we are using Unity3D 2017, the options on a programming language are limited. All scripts are written in C#. Our main reason to go with this language is, it is the only supported one, at the moment.
@@ -195,7 +195,7 @@ We unite programmers with varying backgrounds, hence we need to decide on a codi
         }
     }
 
-## Not Covered?
+## More Conventions
 For every case not covered by the above guide, consult the [C# Coding Conventions by Microsoft](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
 
 When still in doubt, consult [common sense](https://google.com) ;)
