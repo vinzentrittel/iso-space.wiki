@@ -201,5 +201,5 @@ For every case not covered by the above guide, consult the [C# Coding Convention
 When still in doubt, consult [common sense](https://google.com) ;)
 
 
-# Filename
-Follow the **UpperCaseConvention** for your *.cs files
+# Filenames
+Follow the **UpperCamelCase** convention for your *.cs files
