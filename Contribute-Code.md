@@ -8,7 +8,7 @@
   * [Naming](#naming)
   * [File Organization](#file-organization)
   * [More Conventions](#more-conventions)
-* [How to name your files](#filename)
+* [How to name your files](#filenames)
 
 Since we are using Unity3D 2017, the options on a programming language are limited. All scripts are written in C#. Our main reason to go with this language is, it is the only supported one, at the moment.
 
