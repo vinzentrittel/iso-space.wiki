@@ -1,5 +1,5 @@
 # Table of Content
-* Coding Conventions
+* [Coding Conventions](#c-coding-guidelines)
   * [Bracing](#bracing)
   * [Single Line Statements](#single-line-statements)
   * [Commenting](#commenting)
